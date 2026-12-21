@@ -1,0 +1,1 @@
+{"max_pivot_extension_pct":7,"max_ma_extension_pct":20,"min_turnover_cr":5,"min_price":50,"fundamental_limit":15,"ai_limit":3,"initial_capital":100000,"position_pct":10,"stop_pct":10,"target_pct":30,"max_sessions":130,"round_trip_cost_pct":0.30,"ai_model":"gpt-5-mini","universe_url":"https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv"}
